@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small helpers for effects */
+.glow:hover {
+  text-shadow: 0 0 12px rgba(16, 185, 129, 0.45);
+}
+
+.outline-1 {
+  --outline-color: rgba(0,0,0,0.85);
+  text-shadow:
+    -1px 0 var(--outline-color),
+     1px 0 var(--outline-color),
+     0 1px var(--outline-color),
+     0 -1px var(--outline-color);
+}
+
+.word-chip {
+  @apply inline-block px-1.5 py-0.5 rounded-md transition-colors;
+}
+.word-chip.highlight {
+  @apply bg-yellow-200;
+}
+.word-chip.block {
+  @apply bg-slate-900 text-white;
+}
+.word-chip.underline {
+  text-decoration: underline;
+  text-decoration-thickness: 0.2rem;
+  text-underline-offset: 0.3rem;
+}
+
+/* simple scrollbars for side panel */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 8px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
